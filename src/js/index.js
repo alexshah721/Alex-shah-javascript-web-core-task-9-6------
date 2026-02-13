@@ -1,3 +1,6 @@
+
+import '../scss/style.scss';
+
 const brandSwiper = new Swiper('.swiper-brand', {
     direction: 'horizontal',
     loop: true,
@@ -50,8 +53,8 @@ showMoreBrandBtn.addEventListener('click', () => {
   });
 
   showMoreBrandBtn.innerHTML = isBrandOpen
-    ? `<img src="assets/images/expand.svg" alt="">Скрыть`
-    : `<img src="assets/images/expand.svg" alt="">Показать все`;
+    ? `<img src="../img/expand.svg" alt="">Скрыть`
+    : `<img src="../img/expand.svg" alt="">Показать все`;
 
 });
 const showMoreTechBtn = document.querySelector('.showmorebtn-tech');
@@ -67,8 +70,8 @@ showMoreTechBtn.addEventListener('click', () => {
   });
 
   showMoreTechBtn.innerHTML = isTechOpen
-    ? `<img src="assets/images/expand.svg" alt="">Скрыть`
-    : `<img src="assets/images/expand.svg" alt="">Показать все`;
+    ? `<img src="../img/expand.svg" alt="">Скрыть`
+    : `<img src="../img/expand.svg" alt="">Показать все`;
 
 });
 
@@ -85,8 +88,8 @@ showMoreLoremBtn.addEventListener('click', () => {
   showMoreLoremBtn.classList.toggle('is-open', isLoremOpen);
 
   showMoreLoremBtn.innerHTML = isLoremOpen
-   ? `<img src="assets/images/expand.svg" alt="">Скрыть`
-    : `<img src="assets/images/expand.svg" alt="">Читать далее`;
+   ? `<img src="../img/expand.svg" alt="">Скрыть`
+    : `<img src="../img/expand.svg" alt="">Читать далее`;
 
 });
 
